@@ -10,7 +10,7 @@ New models often appear on an API, a catalog or a changelog before anyone announ
 - [Leaderboards and benchmarks](#leaderboards-and-benchmarks)
 - [Official changelogs](#official-changelogs)
 - [Official announcement blogs](#official-announcement-blogs)
-- [Model hubs](#model-hubs)
+- [Model hubs and official model lists](#model-hubs-and-official-model-lists)
 - [Related lists](#related-lists)
 
 ## Release trackers and catalogs
@@ -48,9 +48,14 @@ New models often appear on an API, a catalog or a changelog before anyone announ
 - [OpenAI news](https://openai.com/news/) - OpenAI product and model announcements.
 - [Qwen blog](https://qwenlm.github.io/blog/) - Alibaba's Qwen model releases.
 
-## Model hubs
+## Model hubs and official model lists
 
+- [Claude models overview](https://docs.claude.com/en/docs/about-claude/models/overview) - Current Claude model IDs, context windows and pricing.
+- [DeepSeek models and pricing](https://api-docs.deepseek.com/quick_start/pricing) - DeepSeek's live API models with prices.
+- [Gemini models](https://ai.google.dev/gemini-api/docs/models) - Every Gemini API model with its versions and status.
 - [Hugging Face models](https://huggingface.co/models) - Open-weights models; sort by recently created or trending.
+- [Mistral models overview](https://docs.mistral.ai/getting-started/models/models_overview/) - Mistral's current and legacy models.
+- [OpenAI models](https://platform.openai.com/docs/models) - OpenAI's API models with snapshots and deprecations.
 
 ## Related lists
 
