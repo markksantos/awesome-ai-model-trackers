@@ -15,6 +15,7 @@ New models often appear on an API, a catalog or a changelog before anyone announ
 
 ## Release trackers and catalogs
 
+- [AI Model Index](https://aimodelsindex.com/models) - Public catalog of AI model releases with evidence sources and comparison links.
 - [ArtificialWatch](https://artificialwatch.com/) - Checks provider APIs every 60 seconds and alerts you by email, push, SMS or phone call when a new model goes live; keeps a public track record of first-seen times. (Built by this list's maintainer.)
 - [Epoch AI: Data on AI models](https://epoch.ai/data/ai-models) - Public database of over 3,600 machine learning models with release dates, parameters and training compute.
 - [Models.dev](https://models.dev/) - Open-source database of AI model specs, pricing and features.
